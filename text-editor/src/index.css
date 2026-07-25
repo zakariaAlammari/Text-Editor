@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+.ProseMirror{
+          outline: none;
+          min-height: 550px;
+}
+.ProseMirror h1{
+          font-size: 2rem;
+          font-weight: bold;
+          margin-top: 20px;
+}
+.ProseMirror h2{
+          font-size: 1.5rem;
+          font-weight: bold;
+          margin-top: 15px;
+}
+
+.ProseMirror p{
+          margin: 12px 0;
+}
+
+.ProseMirror ul{
+          list-style: disc;
+          margin-left: 30px;
+}
+.ProseMirror ol{
+          list-style: decimal;
+          margin-left: 30px;
+}
